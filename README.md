@@ -24,13 +24,16 @@ Plan limits differ. Free accounts get five projects. Memory is on by default for
 
 A classic project has three parts: knowledge files, instructions, and chats.
 
-1. Create a new project named ```Lab: Ridge Partners```.
-2. If you see a **Project coordinator** option in the new project dialog, turn it **off** for now. You will use it in Part 5.
-3. Upload both files from `starter/knowledge/`:
+1. Create a new project named
+```
+Lab: Ridge Partners
+```
+3. If you see a **Project coordinator** option in the new project dialog, turn it **off** for now. You will use it in Part 5.
+4. Upload both files from `starter/knowledge/`:
    - `fund-faq.md`
    - `style-guide.md`
-4. Open `starter/instructions.txt`. Paste its text into the project instructions.
-5. Start a chat in the project and ask:
+5. Open `starter/instructions.txt`. Paste its text into the project instructions.
+6. Start a chat in the project and ask:
 
    > What is the minimum commitment for Ridge Growth Fund II, and how should you format your answer?
 
