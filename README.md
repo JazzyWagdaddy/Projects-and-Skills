@@ -10,7 +10,6 @@ You will build a Claude Project, test how chats and memory behave, and practice 
 
 | Part | Minutes | Task |
 |------|---------|------|
-| 0 | 2 | Set up |
 | 1 | 4 | Build a classic project |
 | 2 | 3 | Prove that chats are isolated |
 | 3 | 4 | Test project memory and the isolation toggle |
@@ -21,19 +20,11 @@ You will build a Claude Project, test how chats and memory behave, and practice 
 
 Plan limits differ. Free accounts get five projects. Memory is on by default for Free, Pro, Max, and Ultra. On Team and Enterprise, an owner decides whether memory is available. If a setting is missing, your admin has likely turned it off. Note it and move on.
 
-## Part 0: Set up (2 min)
-
-1. Download or clone this repo. You need the `starter/` folder.
-2. Open Claude and sign in.
-3. Open [lab-notes.md](lab-notes.md) in a text editor. You will record one result per part.
-
-Everything in `starter/` is fictional. Do not replace it with real client data.
-
 ## Part 1: Build a classic project (4 min)
 
 A classic project has three parts: knowledge files, instructions, and chats.
 
-1. Create a new project named `Lab: Ridge Partners`.
+1. Create a new project named ```Lab: Ridge Partners```.
 2. If you see a **Project coordinator** option in the new project dialog, turn it **off** for now. You will use it in Part 5.
 3. Upload both files from `starter/knowledge/`:
    - `fund-faq.md`
