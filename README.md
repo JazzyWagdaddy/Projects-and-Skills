@@ -35,7 +35,9 @@ Lab: Ridge Partners
 5. Open `starter/instructions.txt`. Paste its text into the project instructions.
 6. Start a chat in the project and ask:
 
-   > What is the minimum commitment for Ridge Growth Fund II, and how should you format your answer?
+```
+What is the minimum commitment for Ridge Growth Fund II, and how should you format your answer?
+```
 
 **Check:** Claude should answer from the FAQ (the minimum is stated there) and follow the style guide. If it does not, confirm the files uploaded and the instructions saved.
 
@@ -45,10 +47,16 @@ Record in `lab-notes.md`: the minimum Claude gave and one style rule it followed
 
 Chats inside a project do not share context with each other. Only knowledge and instructions carry over.
 
-1. In your Part 1 chat, say: `For this chat only, call me Captain Ridge.`
-2. Confirm Claude uses the name.
-3. Open a **new chat** in the same project.
-4. Ask: `What should you call me?`
+1. In your Part 1 chat, say:
+```
+For this chat only, call me Captain Ridge.
+```
+3. Confirm Claude uses the name.
+4. Open a **new chat** in the same project.
+5. Ask:
+```
+What should you call me?
+```
 
 **Check:** The second chat should not know the name. If it does, memory supplied it. Part 3 explains why.
 
