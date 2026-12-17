@@ -1,0 +1,6 @@
+title: Claude Projects Hands-On Lab
+description: A 20-minute lab on Claude Projects
+theme: jekyll-theme-minimal
+exclude:
+  - FACILITATOR.md
+  - starter
